@@ -134,6 +134,40 @@ const PRODUCTS = [
       },
     ],
   },
+  {
+    id: "two-bottle-combo",
+    name: "SHREEM 2-Bottle Wellness Combo",
+    shortTitle: "2-Bottle Combo",
+    heroTabLabel: "2-Bottle Combo",
+    subtitle: "Hair Oil (100 mL) + Joint Pain Relief Oil (50 mL)",
+    isCombo: true,
+    originalPrice: 540,
+    price: 468,
+    savingsText: "Save ₹72 · ~13% OFF",
+    volume: "100 mL + 50 mL",
+    image: "assets/cutouts/hair-oil-v4.png",
+    comboImages: [
+      "assets/cutouts/hair-oil-v4.png",
+      "assets/cutouts/joint-pain-oil-v4.png",
+    ],
+    imageAlt: "SHREEM 2-Bottle Combo with Herbal Hair Oil and Joint Pain Relief Oil",
+    description:
+      "Complete daily herbal care pairing our 100% Natural Herbal Hair Oil (100 mL) with our fast-absorbing Herbal Joint Pain Relief Oil (50 mL) at a combined bundle savings.",
+    ritual:
+      "Use Herbal Hair Oil for nourishing scalp massage and Herbal Joint Pain Relief Oil for targeted daily joint and muscle comfort.",
+    whatsappMessage:
+      "Hello SHREEM, I want to order SHREEM 2-Bottle Wellness Combo (100 mL + 50 mL - ₹468).",
+    ingredients: [
+      {
+        name: "9 Hair Botanicals",
+        role: "Coconut Oil, Sesame Oil, Mandaram, Amla, Aloe Vera, Fenugreek Seeds, Rosemary, Neem Leaves & Flaxseeds.",
+      },
+      {
+        name: "12 Joint Botanicals",
+        role: "Sesame Oil, Almond Oil, Coconut Oil, Turmeric, Aloe Vera, Ginger, Fenugreek, Rosemary, Neem, Clove, Eucalyptus & Peppermint.",
+      },
+    ],
+  },
 ];
 
 const UPCOMING_PRODUCTS = [
