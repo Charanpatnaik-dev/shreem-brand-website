@@ -25,10 +25,12 @@ export default defineConfig(() => {
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
           }
-          const rootScript = path.resolve(__dirname, 'script.js');
-          if (fs.existsSync(distDir) && fs.existsSync(rootScript)) {
-            fs.copyFileSync(rootScript, path.resolve(distDir, 'script.js'));
-          }
+          ['products.js', 'script.js'].forEach((fileName) => {
+            const filePath = path.resolve(__dirname, fileName);
+            if (fs.existsSync(distDir) && fs.existsSync(filePath)) {
+              fs.copyFileSync(filePath, path.resolve(distDir, fileName));
+            }
+          });
         },
       },
     ],

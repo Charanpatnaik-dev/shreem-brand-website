@@ -15,16 +15,16 @@
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link rel="icon" type="image/png" sizes="32x32" href="./favicon-32x32.png" />
-    <link rel="icon" type="image/png" sizes="64x64" href="./favicon.png" />
-    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="64x64" href="favicon.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <div class="site-shell">
@@ -33,7 +33,7 @@
         <div class="container header-inner">
           <a href="#top" class="brand-lockup">
             <img
-              src="./assets/cutouts/shreem-logo.png"
+              src="assets/cutouts/shreem-logo.png"
               alt="SHREEM emblem"
               referrerpolicy="no-referrer"
               class="brand-logo"
@@ -79,7 +79,8 @@
 
               <p class="hero-subtitle">
                 SHREEM prepares authentic, man-made botanical formulations from whole seeds,
-                roots, and cold-pressed oils — bottled fresh without synthetic fragrance or shortcuts.
+                roots, herbal and cold-pressed oils — bottled fresh without synthetic fragrance or
+                shortcuts.
               </p>
 
               <div class="hero-actions">
@@ -92,6 +93,7 @@
                 </a>
 
                 <a
+                  id="hero-chat-whatsapp"
                   href="https://wa.me/919059090627?text=Hello%20SHREEM%2C%20I%20would%20like%20to%20know%20more%20about%20your%20handcrafted%20herbal%20oils."
                   target="_blank"
                   rel="noopener noreferrer"
@@ -106,7 +108,7 @@
 
               <div class="hero-stats">
                 <div>
-                  <p class="stat-value tabular-nums">2</p>
+                  <p id="hero-stat-count" class="stat-value tabular-nums">2</p>
                   <p class="stat-label">Signature Oils</p>
                 </div>
                 <div>
@@ -125,6 +127,98 @@
               <div id="hero-stage" class="hero-stage">
                 <div class="stage-glow" aria-hidden="true"></div>
 
+                <!-- Blurred Tree Leaves & Sunlit Canopy Backdrop -->
+                <div class="stage-canopy" aria-hidden="true">
+                  <div class="canopy-bokeh canopy-bokeh-1"></div>
+                  <div class="canopy-bokeh canopy-bokeh-2"></div>
+                  <div class="canopy-bokeh canopy-bokeh-3"></div>
+                  <div class="canopy-bokeh canopy-bokeh-4"></div>
+
+                  <!-- Deep out-of-focus background canopy -->
+                  <svg class="canopy-leaves canopy-leaves-deep" viewBox="0 0 600 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <path id="leaf-wide" d="M0 0 C18 -26, 62 -28, 92 -2 C64 26, 20 26, 0 0 Z" />
+                      <path id="leaf-slender" d="M0 0 C20 -18, 66 -16, 98 2 C66 20, 20 18, 0 0 Z" />
+                    </defs>
+                    <use href="#leaf-wide" transform="translate(-10 55) rotate(22) scale(1.7)" fill="#4D7350" opacity="0.44"/>
+                    <use href="#leaf-wide" transform="translate(80 15) rotate(38) scale(1.5)" fill="#395A3E" opacity="0.42"/>
+                    <use href="#leaf-slender" transform="translate(150 95) rotate(12) scale(1.4)" fill="#6C9162" opacity="0.34"/>
+                    <use href="#leaf-wide" transform="translate(470 25) rotate(148) scale(1.8)" fill="#345339" opacity="0.46"/>
+                    <use href="#leaf-wide" transform="translate(595 95) rotate(168) scale(1.6)" fill="#4B7250" opacity="0.42"/>
+                    <use href="#leaf-slender" transform="translate(445 145) rotate(135) scale(1.4)" fill="#789C69" opacity="0.32"/>
+                    <use href="#leaf-wide" transform="translate(45 270) rotate(-18) scale(1.65)" fill="#547B54" opacity="0.35"/>
+                    <use href="#leaf-wide" transform="translate(565 265) rotate(196) scale(1.7)" fill="#3F6245" opacity="0.38"/>
+                    <use href="#leaf-slender" transform="translate(120 420) rotate(-32) scale(1.5)" fill="#4C724F" opacity="0.36"/>
+                    <use href="#leaf-wide" transform="translate(490 435) rotate(208) scale(1.6)" fill="#36573C" opacity="0.38"/>
+                    <use href="#leaf-wide" transform="translate(275 110) rotate(18) scale(1.25)" fill="#89A874" opacity="0.22"/>
+                  </svg>
+
+                  <!-- Mid-ground natural botanical twigs & pointed leaves -->
+                  <svg class="canopy-leaves canopy-leaves-mid" viewBox="0 0 600 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <path id="leaf-botanical" d="M0 0 C16 -17, 54 -19, 82 -2 C58 18, 18 17, 0 0 Z" />
+                      <path id="leaf-neem" d="M0 0 C14 -12, 46 -13, 72 0 C46 13, 14 12, 0 0 Z" />
+                    </defs>
+
+                    <path d="M-25 48 Q85 95 215 178" stroke="#37573C" stroke-width="3.2" stroke-linecap="round" opacity="0.45"/>
+                    <use href="#leaf-botanical" transform="translate(18 68) rotate(-24) scale(1.05)" fill="#4E7552" opacity="0.52"/>
+                    <use href="#leaf-botanical" transform="translate(42 82) rotate(42) scale(1.1)" fill="#3A5B40" opacity="0.48"/>
+                    <use href="#leaf-neem" transform="translate(86 102) rotate(-18) scale(1.15)" fill="#638A5C" opacity="0.48"/>
+                    <use href="#leaf-botanical" transform="translate(106 118) rotate(36) scale(1.0)" fill="#456A4A" opacity="0.46"/>
+                    <use href="#leaf-neem" transform="translate(148 138) rotate(-12) scale(1.05)" fill="#779B68" opacity="0.42"/>
+                    <use href="#leaf-neem" transform="translate(168 152) rotate(30) scale(0.95)" fill="#527854" opacity="0.4"/>
+                    <use href="#leaf-neem" transform="translate(206 172) rotate(12) scale(0.85)" fill="#6F9463" opacity="0.34"/>
+
+                    <path d="M65 -10 Q135 55 235 88" stroke="#456A4A" stroke-width="2.5" stroke-linecap="round" opacity="0.35"/>
+                    <use href="#leaf-neem" transform="translate(96 20) rotate(52) scale(1.0)" fill="#5B8157" opacity="0.42"/>
+                    <use href="#leaf-neem" transform="translate(132 45) rotate(-8) scale(1.05)" fill="#3E6144" opacity="0.4"/>
+                    <use href="#leaf-neem" transform="translate(165 62) rotate(34) scale(0.95)" fill="#7A9C6B" opacity="0.36"/>
+                    <use href="#leaf-neem" transform="translate(212 80) rotate(8) scale(0.85)" fill="#577D55" opacity="0.32"/>
+
+                    <path d="M625 32 Q495 88 375 182" stroke="#345339" stroke-width="3.2" stroke-linecap="round" opacity="0.46"/>
+                    <use href="#leaf-botanical" transform="translate(572 58) rotate(148) scale(1.15)" fill="#3A5B40" opacity="0.54"/>
+                    <use href="#leaf-botanical" transform="translate(550 74) rotate(-142) scale(1.05)" fill="#567E54" opacity="0.48"/>
+                    <use href="#leaf-neem" transform="translate(502 98) rotate(154) scale(1.1)" fill="#426748" opacity="0.48"/>
+                    <use href="#leaf-botanical" transform="translate(480 116) rotate(-148) scale(1.0)" fill="#6B9061" opacity="0.44"/>
+                    <use href="#leaf-neem" transform="translate(432 142) rotate(156) scale(1.05)" fill="#4D7452" opacity="0.42"/>
+                    <use href="#leaf-neem" transform="translate(414 156) rotate(-152) scale(0.95)" fill="#7B9D6C" opacity="0.38"/>
+                    <use href="#leaf-neem" transform="translate(380 178) rotate(168) scale(0.85)" fill="#587E56" opacity="0.34"/>
+
+                    <path d="M-20 290 Q45 255 112 248" stroke="#3E6144" stroke-width="2.8" stroke-linecap="round" opacity="0.36"/>
+                    <use href="#leaf-botanical" transform="translate(12 276) rotate(-38) scale(1.15)" fill="#3F6245" opacity="0.46"/>
+                    <use href="#leaf-neem" transform="translate(38 272) rotate(18) scale(1.1)" fill="#62895B" opacity="0.42"/>
+                    <use href="#leaf-neem" transform="translate(76 254) rotate(-26) scale(1.0)" fill="#4A704F" opacity="0.38"/>
+                    <use href="#leaf-neem" transform="translate(95 258) rotate(22) scale(0.9)" fill="#7D9F6D" opacity="0.32"/>
+
+                    <path d="M620 278 Q548 252 478 252" stroke="#36573C" stroke-width="2.8" stroke-linecap="round" opacity="0.38"/>
+                    <use href="#leaf-botanical" transform="translate(585 266) rotate(-146) scale(1.15)" fill="#37573C" opacity="0.48"/>
+                    <use href="#leaf-neem" transform="translate(556 262) rotate(160) scale(1.1)" fill="#5B8157" opacity="0.42"/>
+                    <use href="#leaf-neem" transform="translate(514 252) rotate(-156) scale(1.0)" fill="#476D4D" opacity="0.38"/>
+                    <use href="#leaf-neem" transform="translate(492 256) rotate(156) scale(0.9)" fill="#759867" opacity="0.32"/>
+
+                    <path d="M-15 470 Q58 430 132 418" stroke="#3E6144" stroke-width="2.8" stroke-linecap="round" opacity="0.38"/>
+                    <use href="#leaf-botanical" transform="translate(18 452) rotate(-32) scale(1.2)" fill="#3D5F43" opacity="0.48"/>
+                    <use href="#leaf-neem" transform="translate(56 442) rotate(12) scale(1.1)" fill="#5B8157" opacity="0.42"/>
+                    <use href="#leaf-neem" transform="translate(96 426) rotate(-22) scale(0.95)" fill="#729665" opacity="0.36"/>
+
+                    <path d="M615 476 Q538 436 462 424" stroke="#36573C" stroke-width="2.8" stroke-linecap="round" opacity="0.4"/>
+                    <use href="#leaf-botanical" transform="translate(578 456) rotate(-150) scale(1.2)" fill="#37573C" opacity="0.5"/>
+                    <use href="#leaf-neem" transform="translate(538 446) rotate(168) scale(1.1)" fill="#537953" opacity="0.44"/>
+                    <use href="#leaf-neem" transform="translate(498 430) rotate(-158) scale(0.95)" fill="#6C9162" opacity="0.36"/>
+                  </svg>
+
+                  <!-- Soft foreground corner bokeh leaves -->
+                  <svg class="canopy-leaves canopy-leaves-near" viewBox="0 0 600 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                      <path id="leaf-fg" d="M0 0 C22 -24, 72 -24, 108 0 C72 24, 22 24, 0 0 Z" />
+                    </defs>
+                    <use href="#leaf-fg" transform="translate(-25 185) rotate(24) scale(1.2)" fill="#2F4E35" opacity="0.34"/>
+                    <use href="#leaf-fg" transform="translate(625 215) rotate(154) scale(1.25)" fill="#2B4831" opacity="0.34"/>
+                    <use href="#leaf-fg" transform="translate(-15 415) rotate(-18) scale(1.3)" fill="#3E6144" opacity="0.32"/>
+                    <use href="#leaf-fg" transform="translate(615 425) rotate(196) scale(1.3)" fill="#36573C" opacity="0.32"/>
+                  </svg>
+                </div>
+
                 <!-- Stage Header -->
                 <div class="stage-header">
                   <div class="stage-meta">
@@ -132,78 +226,28 @@
                     <span aria-hidden="true">·</span>
                     <span id="stage-product-volume" class="tabular-nums">100 mL</span>
                     <span aria-hidden="true">·</span>
-                    <span id="stage-product-mrp" class="stage-meta-mrp tabular-nums">₹270 MRP</span>
+                    <span id="stage-product-mrp" class="stage-meta-mrp tabular-nums"><s class="price-mrp-strike">₹300</s> ₹270</span>
                   </div>
 
-                  <div class="segmented-control" role="tablist" aria-label="Highlight bottle">
-                    <button
-                      type="button"
-                      class="seg-btn is-active"
-                      data-hero-select="hair-oil"
-                      aria-selected="true"
-                    >
-                      Hair Oil
-                    </button>
-                    <button
-                      type="button"
-                      class="seg-btn"
-                      data-hero-select="joint-pain-oil"
-                      aria-selected="false"
-                    >
-                      Joint Oil
-                    </button>
-                  </div>
+                  <div
+                    id="hero-stage-tabs"
+                    class="segmented-control"
+                    role="tablist"
+                    aria-label="Highlight bottle"
+                  ></div>
                 </div>
 
-                <!-- Cutout Bottles Stage -->
-                <div class="stage-bottles">
-                  <button
-                    type="button"
-                    id="hero-bottle-hair"
-                    class="bottle-spotlight is-active"
-                    aria-label="Highlight SHREEM Herbal Hair Oil"
-                  >
-                    <div class="bottle-float-a">
-                      <img
-                        src="./assets/cutouts/hair-oil-v3.png"
-                        alt="SHREEM Herbal Hair Oil 100 mL bottle cutout"
-                        referrerpolicy="no-referrer"
-                        class="bottle-img bottle-img-hair"
-                      />
-                    </div>
-                    <div class="bottle-shadow shadow-pulse-a" aria-hidden="true"></div>
-                  </button>
-
-                  <button
-                    type="button"
-                    id="hero-bottle-joint"
-                    class="bottle-spotlight"
-                    aria-label="Highlight SHREEM Herbal Joint Pain Relief Oil"
-                  >
-                    <div class="bottle-float-b">
-                      <img
-                        src="./assets/cutouts/joint-pain-oil-v3.png"
-                        alt="SHREEM Herbal Joint Pain Relief Oil 50 mL bottle cutout"
-                        referrerpolicy="no-referrer"
-                        class="bottle-img bottle-img-joint"
-                      />
-                    </div>
-                    <div class="bottle-shadow shadow-pulse-b" aria-hidden="true"></div>
-                  </button>
-                </div>
+                <!-- Cutout Bottles Stage (rendered dynamically from PRODUCTS) -->
+                <div id="hero-stage-bottles" class="stage-bottles"></div>
 
                 <!-- Stage Footer -->
                 <div class="stage-footer">
-                  <p id="stage-ingredients-note" class="stage-note">
-                    9 whole botanical ingredients · Hand-bottled
-                  </p>
+                  <p id="stage-ingredients-note" class="stage-note"></p>
                   <button
                     type="button"
                     id="stage-add-btn"
                     class="stage-add-link"
-                  >
-                    Add Herbal Hair Oil to Order
-                  </button>
+                  ></button>
                 </div>
               </div>
             </div>
@@ -216,7 +260,7 @@
             <div class="section-header-split">
               <div>
                 <p class="section-kicker">Current Collection · Small-Batch Release</p>
-                <h2 class="section-title">Two Essential Formulations</h2>
+                <h2 class="section-title">Essential Formulations</h2>
               </div>
               <p class="section-lead">
                 Every bottle is infused and packed by hand in limited quantities. Select an oil to
@@ -224,162 +268,8 @@
               </p>
             </div>
 
-            <div class="product-grid">
-              <!-- Product 1: Herbal Hair Oil -->
-              <article class="product-card">
-                <div class="product-card-stage">
-                  <div class="card-glow" aria-hidden="true"></div>
-                  <img
-                    src="./assets/cutouts/hair-oil-v3.png"
-                    alt="SHREEM Herbal Hair Oil 100 mL bottle"
-                    referrerpolicy="no-referrer"
-                    class="card-bottle-img"
-                  />
-                </div>
-
-                <div class="product-card-body">
-                  <div>
-                    <div class="product-meta-row">
-                      <span>100% Natural · Small-Batch Infused</span>
-                      <span class="tabular-nums meta-volume">100 mL</span>
-                    </div>
-
-                    <div class="product-title-row">
-                      <h3 class="product-title">Herbal Hair Oil</h3>
-                      <p class="product-price tabular-nums">
-                        ₹270 <span class="mrp-suffix">MRP</span>
-                      </p>
-                    </div>
-
-                    <p class="product-desc">
-                      Slow-simmered by hand with cold-pressed coconut and sesame oils infused with
-                      nine whole herbs, seeds, and blossoms to nourish roots and restore natural softness.
-                    </p>
-
-                    <div class="product-botanicals">
-                      <div class="botanicals-header">
-                        <span class="botanicals-count">Key Botanicals (9)</span>
-                        <a
-                          href="#ingredients"
-                          class="text-link-gold"
-                          data-inspect-product="hair-oil"
-                        >
-                          View Full Breakdown
-                        </a>
-                      </div>
-                      <p class="botanicals-list">
-                        Coconut Oil · Sesame Oil · Mandaram · Amla · Aloe Vera · Fenugreek Seeds ·
-                        Rosemary · Neem Leaves · Flaxseeds
-                      </p>
-                    </div>
-                  </div>
-
-                  <div class="product-actions">
-                    <button
-                      type="button"
-                      class="btn btn-primary btn-sm flex-1"
-                      data-add-product="hair-oil"
-                    >
-                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M5 12h14" />
-                        <path d="M12 5v14" />
-                      </svg>
-                      <span>Add to WhatsApp Order</span>
-                    </button>
-
-                    <a
-                      href="https://wa.me/919059090627?text=Hello%20SHREEM%2C%20I%20want%20to%20order%20SHREEM%20Herbal%20Hair%20Oil%20(100%20mL%20-%20%E2%82%B9270%20MRP)."
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="btn btn-outline btn-sm"
-                    >
-                      <svg class="icon icon-whatsapp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
-                      </svg>
-                      <span>Direct Buy</span>
-                    </a>
-                  </div>
-                </div>
-              </article>
-
-              <!-- Product 2: Joint Pain Relief Oil -->
-              <article class="product-card">
-                <div class="product-card-stage">
-                  <div class="card-glow" aria-hidden="true"></div>
-                  <img
-                    src="./assets/cutouts/joint-pain-oil-v3.png"
-                    alt="SHREEM Herbal Joint Pain Relief Oil 50 mL bottle"
-                    referrerpolicy="no-referrer"
-                    class="card-bottle-img"
-                  />
-                </div>
-
-                <div class="product-card-body">
-                  <div>
-                    <div class="product-meta-row">
-                      <span>Hand-Infused · Targeted Comfort</span>
-                      <span class="tabular-nums meta-volume">50 mL</span>
-                    </div>
-
-                    <div class="product-title-row">
-                      <h3 class="product-title">Joint Pain Relief Oil</h3>
-                      <p class="product-price tabular-nums">
-                        ₹240 <span class="mrp-suffix">MRP</span>
-                      </p>
-                    </div>
-
-                    <p class="product-desc">
-                      A warming, fast-absorbing herbal blend of twelve roots, leaves, and essential
-                      botanicals crafted in small batches to ease everyday stiffness in knees,
-                      shoulders, and back.
-                    </p>
-
-                    <div class="product-botanicals">
-                      <div class="botanicals-header">
-                        <span class="botanicals-count">Key Botanicals (12)</span>
-                        <a
-                          href="#ingredients"
-                          class="text-link-gold"
-                          data-inspect-product="joint-pain-oil"
-                        >
-                          View Full Breakdown
-                        </a>
-                      </div>
-                      <p class="botanicals-list">
-                        Sesame Oil · Almond Oil · Coconut Oil · Turmeric · Aloe Vera · Ginger ·
-                        Fenugreek · Rosemary · Neem · Clove · Eucalyptus · Peppermint
-                      </p>
-                    </div>
-                  </div>
-
-                  <div class="product-actions">
-                    <button
-                      type="button"
-                      class="btn btn-primary btn-sm flex-1"
-                      data-add-product="joint-pain-oil"
-                    >
-                      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M5 12h14" />
-                        <path d="M12 5v14" />
-                      </svg>
-                      <span>Add to WhatsApp Order</span>
-                    </button>
-
-                    <a
-                      href="https://wa.me/919059090627?text=Hello%20SHREEM%2C%20I%20want%20to%20order%20SHREEM%20Herbal%20Joint%20Pain%20Relief%20Oil%20(50%20mL%20-%20%E2%82%B9240%20MRP)."
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      class="btn btn-outline btn-sm"
-                    >
-                      <svg class="icon icon-whatsapp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
-                      </svg>
-                      <span>Direct Buy</span>
-                    </a>
-                  </div>
-                </div>
-              </article>
-            </div>
+            <!-- Product cards rendered dynamically from PRODUCTS -->
+            <div id="product-grid" class="product-grid"></div>
 
             <div class="catalog-more-strip">
               <p>
@@ -400,24 +290,12 @@
                 <h2 class="section-title">Every Herb &amp; Oil Inside</h2>
               </div>
 
-              <div class="segmented-control" role="tablist" aria-label="Select formulation ingredients">
-                <button
-                  type="button"
-                  class="seg-btn is-active"
-                  data-ledger-product="hair-oil"
-                  aria-selected="true"
-                >
-                  Herbal Hair Oil (9)
-                </button>
-                <button
-                  type="button"
-                  class="seg-btn"
-                  data-ledger-product="joint-pain-oil"
-                  aria-selected="false"
-                >
-                  Joint Pain Relief Oil (12)
-                </button>
-              </div>
+              <div
+                id="ledger-tabs"
+                class="segmented-control"
+                role="tablist"
+                aria-label="Select formulation ingredients"
+              ></div>
             </div>
 
             <div class="ledger-grid">
@@ -426,13 +304,11 @@
               <div class="ingredient-detail-card">
                 <div>
                   <div class="detail-top-row">
-                    <span id="detail-product-name">SHREEM Herbal Hair Oil</span>
-                    <span id="detail-counter" class="tabular-nums">01 / 09</span>
+                    <span id="detail-product-name"></span>
+                    <span id="detail-counter" class="tabular-nums"></span>
                   </div>
-                  <h3 id="detail-ingredient-name" class="detail-title">Coconut Oil</h3>
-                  <p id="detail-ingredient-role" class="detail-role">
-                    Deep-conditioning base that penetrates the hair shaft to reduce dryness.
-                  </p>
+                  <h3 id="detail-ingredient-name" class="detail-title"></h3>
+                  <p id="detail-ingredient-role" class="detail-role"></p>
                 </div>
 
                 <div class="detail-ritual-box">
@@ -507,6 +383,7 @@
               </div>
 
               <a
+                id="upcoming-notify-whatsapp"
                 href="https://wa.me/919059090627?text=Hello%20SHREEM%2C%20please%20notify%20me%20on%20WhatsApp%20when%20your%20upcoming%20herbal%20products%20are%20released."
                 target="_blank"
                 rel="noopener noreferrer"
@@ -519,82 +396,8 @@
               </a>
             </div>
 
-            <div class="upcoming-grid">
-              <div class="upcoming-card">
-                <div>
-                  <div class="upcoming-meta">
-                    <span>Daily Cleansing</span>
-                    <span aria-hidden="true">·</span>
-                    <span class="upcoming-eta">In Formulation</span>
-                  </div>
-                  <h3 class="upcoming-card-title">Herbal Snana Choornam</h3>
-                  <p class="upcoming-card-body">
-                    Sun-dried botanicals, vetiver, and green gram milled in small runs for gentle
-                    daily bathing.
-                  </p>
-                </div>
-                <div class="upcoming-card-footer">
-                  <a
-                    href="https://wa.me/919059090627?text=Hello%20SHREEM%2C%20I%20am%20interested%20in%20the%20upcoming%20%22Herbal%20Snana%20Choornam%22.%20Please%20let%20me%20know%20when%20it%20launches."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="upcoming-link"
-                  >
-                    Ask About Early Access on WhatsApp
-                  </a>
-                </div>
-              </div>
-
-              <div class="upcoming-card">
-                <div>
-                  <div class="upcoming-meta">
-                    <span>Targeted Care</span>
-                    <span aria-hidden="true">·</span>
-                    <span class="upcoming-eta">Small-Batch Testing</span>
-                  </div>
-                  <h3 class="upcoming-card-title">Beeswax &amp; Herb Relief Balm</h3>
-                  <p class="upcoming-card-body">
-                    A pocket-sized solid salve built on our joint-care botanicals for travel and
-                    desk use.
-                  </p>
-                </div>
-                <div class="upcoming-card-footer">
-                  <a
-                    href="https://wa.me/919059090627?text=Hello%20SHREEM%2C%20I%20am%20interested%20in%20the%20upcoming%20%22Beeswax%20%26%20Herb%20Relief%20Balm%22.%20Please%20let%20me%20know%20when%20it%20launches."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="upcoming-link"
-                  >
-                    Ask About Early Access on WhatsApp
-                  </a>
-                </div>
-              </div>
-
-              <div class="upcoming-card">
-                <div>
-                  <div class="upcoming-meta">
-                    <span>Hair Ritual</span>
-                    <span aria-hidden="true">·</span>
-                    <span class="upcoming-eta">Coming Soon</span>
-                  </div>
-                  <h3 class="upcoming-card-title">Pure Rosemary &amp; Amla Mist</h3>
-                  <p class="upcoming-card-body">
-                    Water-distilled herbal hydrosol crafted for lightweight mid-week scalp
-                    refreshment.
-                  </p>
-                </div>
-                <div class="upcoming-card-footer">
-                  <a
-                    href="https://wa.me/919059090627?text=Hello%20SHREEM%2C%20I%20am%20interested%20in%20the%20upcoming%20%22Pure%20Rosemary%20%26%20Amla%20Mist%22.%20Please%20let%20me%20know%20when%20it%20launches."
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="upcoming-link"
-                  >
-                    Ask About Early Access on WhatsApp
-                  </a>
-                </div>
-              </div>
-            </div>
+            <!-- Upcoming cards rendered dynamically from UPCOMING_PRODUCTS -->
+            <div id="upcoming-grid" class="upcoming-grid"></div>
           </div>
         </section>
       </main>
@@ -604,7 +407,7 @@
         <div class="container footer-inner">
           <div class="footer-brand">
             <img
-              src="./assets/cutouts/shreem-logo.png"
+              src="assets/cutouts/shreem-logo.png"
               alt="SHREEM emblem"
               referrerpolicy="no-referrer"
               class="footer-logo"
@@ -626,6 +429,7 @@
 
           <div class="footer-contact">
             <a
+              id="footer-whatsapp-link"
               href="https://wa.me/919059090627?text=Hello%20SHREEM%2C%20I%20would%20like%20to%20get%20in%20touch%20regarding%20your%20herbal%20products."
               target="_blank"
               rel="noopener noreferrer"
@@ -634,7 +438,7 @@
               <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z" />
               </svg>
-              <span>Contact on WhatsApp · +91 90590 90627</span>
+              <span id="footer-whatsapp-label">Contact on WhatsApp · +91 90590 90627</span>
             </a>
             <p class="footer-note">All orders &amp; inquiries handled exclusively on WhatsApp</p>
           </div>
@@ -717,7 +521,7 @@
             <span id="drawer-bottle-count" class="tabular-nums">0 bottles selected</span>
             <p class="drawer-total-price tabular-nums">
               ₹<span id="drawer-total-amount">0</span>
-              <span class="mrp-suffix">MRP</span>
+              <span class="mrp-suffix">Offer Total</span>
             </p>
           </div>
 
@@ -734,11 +538,12 @@
             <span>Send Order on WhatsApp</span>
           </a>
 
-          <p class="drawer-desk-note">WhatsApp Desk: +91 90590 90627</p>
+          <p id="drawer-desk-note" class="drawer-desk-note">WhatsApp Desk: +91 90590 90627</p>
         </div>
       </div>
     </div>
 
-    <script src="./script.js" defer></script>
+    <script src="products.js" defer></script>
+    <script src="script.js" defer></script>
   </body>
 </html>

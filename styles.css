@@ -382,7 +382,7 @@ input:focus-visible {
   overflow: hidden;
   border-radius: 1rem;
   border: 1px solid var(--ink-faint);
-  background: linear-gradient(180deg, #ffffff 0%, #f5f2ea 55%, #ece6d9 100%);
+  background: radial-gradient(circle at 50% 38%, #fcfbf7 0%, #f1efe5 55%, #e3e5d7 100%);
   padding: 1.5rem;
 }
 
@@ -404,11 +404,81 @@ input:focus-visible {
   top: 2.5rem;
   left: 50%;
   transform: translateX(-50%);
-  width: 18rem;
-  height: 18rem;
+  width: 19rem;
+  height: 19rem;
   border-radius: 9999px;
-  background-color: var(--gold-glow);
-  filter: blur(48px);
+  background-color: rgba(212, 173, 90, 0.22);
+  filter: blur(52px);
+}
+
+.stage-canopy {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.canopy-bokeh {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(34px);
+}
+
+.canopy-bokeh-1 {
+  top: 10%;
+  left: -6%;
+  width: 13rem;
+  height: 13rem;
+  background: rgba(94, 131, 87, 0.22);
+}
+
+.canopy-bokeh-2 {
+  top: 14%;
+  right: -5%;
+  width: 15rem;
+  height: 15rem;
+  background: rgba(75, 114, 80, 0.24);
+}
+
+.canopy-bokeh-3 {
+  bottom: 14%;
+  left: 24%;
+  width: 15rem;
+  height: 11rem;
+  background: rgba(212, 173, 90, 0.18);
+}
+
+.canopy-bokeh-4 {
+  top: 42%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 20rem;
+  height: 18rem;
+  background: rgba(255, 252, 240, 0.55);
+}
+
+.canopy-leaves {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.canopy-leaves-deep {
+  filter: blur(15px);
+  transform: scale(1.05);
+}
+
+.canopy-leaves-mid {
+  filter: blur(5px);
+  transform: scale(1.02);
+}
+
+.canopy-leaves-near {
+  filter: blur(11px);
+  transform: scale(1.06);
 }
 
 .stage-header {
@@ -524,12 +594,12 @@ input:focus-visible {
 
 .bottle-img-hair {
   height: 16rem;
-  filter: drop-shadow(0 20px 28px rgba(19, 34, 25, 0.18));
+  filter: drop-shadow(0 24px 36px rgba(19, 34, 25, 0.11));
 }
 
 .bottle-img-joint {
   height: 14rem;
-  filter: drop-shadow(0 20px 28px rgba(19, 34, 25, 0.2));
+  filter: drop-shadow(0 24px 36px rgba(19, 34, 25, 0.13));
 }
 
 @media (min-width: 640px) {
@@ -548,6 +618,22 @@ input:focus-visible {
   border-radius: 9999px;
   background-color: var(--ink);
   filter: blur(12px);
+}
+
+.stage-base-mist {
+  pointer-events: none;
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 4.5rem;
+  z-index: 20;
+  background: linear-gradient(
+    to top,
+    rgba(232, 233, 221, 0.78) 0%,
+    rgba(232, 233, 221, 0.28) 52%,
+    rgba(232, 233, 221, 0) 100%
+  );
 }
 
 .stage-footer {
@@ -755,6 +841,14 @@ input:focus-visible {
   font-weight: 600;
   color: var(--ink);
   white-space: nowrap;
+}
+
+.price-mrp-strike {
+  text-decoration: line-through;
+  color: var(--ink-subtle);
+  font-weight: 400;
+  font-size: 0.875em;
+  margin-right: 0.3rem;
 }
 
 .mrp-suffix {
