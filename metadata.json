@@ -1,0 +1,6 @@
+{
+  "name": "SHREEM — Handcrafted Herbal Formulations",
+  "description": "Minimal, small-batch handcrafted herbal wellness oils by SHREEM. Featuring 100% Natural Herbal Hair Oil and Herbal Joint Pain Relief Oil, ordered directly via WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
